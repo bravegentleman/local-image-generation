@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime output
+outputs/
+gen/
+.smoke/
+agent-test/
+*.log
+
+# Model weights and generated artifacts
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.bin
+
+# Local configuration / secrets
+config.json
+.comfy-profile
+.env
+.env.*
+!.env.example
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
